@@ -16,6 +16,8 @@ After reading this document you will know how to: set up your mic and speakers, 
 ###### Figure 3. Voice & Video Settings
 ![Voice & Video](https://github.com/srinjon/myfile/blob/main/voice%20and%20video.png)
 <br><br>
-3. Select your Input Device (Mic) from the Input Device dropdown menu (Figure 4)
+3. Select your Input Device (Mic) from the Input Device dropdown menu ([Figure 4](#figure-4-inputoutput-device-settings)).
 <br>
-4. Select your Output Device (Speakers) from the Output Device dropdown menu (Figure 4)
+4. Select your Output Device (Speakers) from the Output Device dropdown menu ([Figure 4](#figure-4-inputoutput-device-settings)).
+###### Figure 4. Input/Output Device Settings
+![Input/Output](https://github.com/srinjon/myfile/blob/main/adjust%20input%20output%20as%20necessary.png)
