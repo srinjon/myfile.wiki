@@ -11,6 +11,11 @@ After reading this document you will know how to: set up your mic and speakers, 
 1. Navigate your **User Settings**.
 ###### Figure 2. User Settings
 ![Figure 2. User Settings](https://github.com/user-attachments/assets/ab19d980-e589-46a9-9f7a-5de6fab4921c)
-<br>
+<br><br>
 2. Click **Voice & Video** under App Settings
 ###### Figure 3. Voice & Video Settings
+![Voice & Video](https://github.com/srinjon/myfile/blob/main/voice%20and%20video.png)
+<br><br>
+3. Select your Input Device (Mic) from the Input Device dropdown menu (Figure 4)
+<br>
+4. Select your Output Device (Speakers) from the Output Device dropdown menu (Figure 4)
