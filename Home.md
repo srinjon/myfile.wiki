@@ -69,3 +69,19 @@ Choose between your mic activating automatically while you speak or activating t
 5. Adjust the Push to Talk Release Delay bar as necessary. This bar indicates how long your mic remains activated after you stop pressing your keybind.
 ###### Figure 11. Push to Talk Release Delay
 ![release delay](https://github.com/user-attachments/assets/3fb9be0c-80e0-4685-8df3-4669467c937c)
+## Join a Voice Channel
+To join a voice channel you must be part of a Discord server with a voice channel you have access to. Learn how to join servers [here](https://support.discord.com/hc/en-us/articles/360034842871-How-do-I-join-a-Server). Voice channels are indicated by a speaker icon. If there is a lock on a speaker, you do not have permission to join that channel without administrator consent.
+###### Figure 12. Voice channels, as indicated by a speaker icon. Notice the lock on the #Streaming Room speaker icon. This means you do not have permission to enter that channel.
+![voice streaming](https://github.com/user-attachments/assets/163c713a-ec65-4710-b5e4-4cdf6e136f5b)
+
+1. Click a channel with a speaker icon.
+2. Chat!
+3. Click Disconnect to leave the channel.
+###### Figure 13. Location of disconnect button.
+![disconnect-location](https://github.com/user-attachments/assets/74780396-db48-4277-b3f9-9fcae67d9ebf)
+## Additional Quick Toggles
+###### Figure 14. Locations of quick toggles to mute/unmute and deafen/undeafen.
+![quick toogles](https://github.com/user-attachments/assets/7f21fe1f-803a-486c-856e-245699bcbd82)
+> ***Disclaimer: This is example software documentation and help content on GitHub Wiki for Melody Plan's technical writing portfolio. Melody Plan is not affiliated with Discord in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of January 21, 2023.***
+
+
