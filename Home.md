@@ -45,7 +45,6 @@ Choose between your mic activating automatically while you speak or activating t
 |Voice Activity|Activates mic automatically when user speaks.|
 |Push to Talk (PPT)|Activates mic on press of a key or shortcut, similar to a walkie-talkie.|
 ### Enable Voice Activity
-
 1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
 2. Click **Voice & Video** under App Settings ([Figure 3](#figure-3-voice--video-settings)).
 3. Select **Voice Activity** under Input Mode.
@@ -56,3 +55,17 @@ Choose between your mic activating automatically while you speak or activating t
 5. Speak into your mic to test input sensitivity (mic sensitivity).
 ###### Figure 8. Mic testing input sensitivity.
 ![mic testing](https://github.com/srinjon/myfile/blob/main/mic%20test.gif)
+### Enable Push to Talk
+1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
+2. Click **Voice & Video** under App Settings ([Figure 3](#figure-3-voice--video-settings)).
+3. Select **Push to Talk** under Input Mode.
+###### Figure 9. Push to Talk 
+![push to talk](https://github.com/srinjon/myfile/blob/main/enable%20push%20to%20talk.png)
+
+4. Hover over the **keyboard icon** under Shortcut. Click **Edit Keybind**. Press a key on your keyboard to bind it as your push to talk button, also known as a keybinding, or shortcut. This is the button you hold down to activate your mic while speaking.
+###### Figure 10. Setting the ALT key as a keybinding or shortcut for Push to Talk.
+![keybinding](https://github.com/srinjon/myfile/blob/main/shortcut%20keybinding%20creation.gif)
+
+5. Adjust the Push to Talk Release Delay bar as necessary. This bar indicates how long your mic remains activated after you stop pressing your keybind.
+###### Figure 11. Push to Talk Release Delay
+![release delay](https://github.com/user-attachments/assets/3fb9be0c-80e0-4685-8df3-4669467c937c)
