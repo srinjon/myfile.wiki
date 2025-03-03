@@ -3,3 +3,7 @@
 Discord is a popular topic-based chat platform where you can share, collaborate, and talk with other Discord users on Discord servers.
 ###### Figure 1. Discord chat in the #beginners topic of a server.
 ![Figure 1. Screenshot of a Discord chat in the Beginners topic of a Discord server.](https://github.com/srinjon/myfile/blob/main/intro.png)
+## What is Discord Voice Chat?
+Voice chat allows users to talk and hear each others' voices. Instead of communicating via typing, voice chat helps free your hands while you game, work, or just hang out with friends online. Voice chat is available in voice channels and in voice calls.
+
+After reading this document you will know how to: set up your mic and speakers, test your mic to ensure it's working at the right volume, enable whether your mic activates automatically while you speak or through a press of a button, and most importantly, join a voice channel to speak with your friends.
