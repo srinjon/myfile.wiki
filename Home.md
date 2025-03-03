@@ -11,23 +11,48 @@ After reading this document you will know how to: set up your mic and speakers, 
 1. Navigate your **User Settings**.
 ###### Figure 2. User Settings
 ![Figure 2. User Settings](https://github.com/user-attachments/assets/ab19d980-e589-46a9-9f7a-5de6fab4921c)
-<br><br>
+
+
 2. Click **Voice & Video** under App Settings
 ###### Figure 3. Voice & Video Settings
 ![Voice & Video](https://github.com/srinjon/myfile/blob/main/voice%20and%20video.png)
-<br><br>
+
+
 3. Select your Input Device (Mic) from the Input Device dropdown menu ([Figure 4](#figure-4-inputoutput-device-settings)).
-<br>
 4. Select your Output Device (Speakers) from the Output Device dropdown menu ([Figure 4](#figure-4-inputoutput-device-settings)).
 ###### Figure 4. Input/Output Device Settings
 ![Input/Output](https://github.com/srinjon/myfile/blob/main/adjust%20input%20output%20as%20necessary.png)
 ## Test Your Mic
 While not required to join voice chat, if you intend to talk in voice mic testing is recommended.
-<br>
+
 1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
 2. Click **Voice & Video** under App Settings ([Figure 3](#figure-3-voice--video-settings)).
 3. Click **Let's Check** and start speaking. Press **Stop Testing** to end your mic test.
 ###### Figure 5. Mic Test in Progress.
 ![Mic test](https://github.com/srinjon/myfile/blob/main/mic%20test.gif)
-<br><br>
+
+
 After you speak, your voice will be played back to you through your selected output device.
+
+
+ 4. Adjust your **Input Volume** (mic volume) and **Output Volume** (speaker volume) as necessary.
+###### Figure 6. Input/Output volume bars.
+![Input/Output](https://github.com/srinjon/myfile/blob/main/adjust%20input%20output%20as%20necessary.png)
+## Choose How Your Mic Picks Up Your Voice (Voice Activity or Push to Talk)
+Choose between your mic activating automatically while you speak or activating through a press of a button.
+|Pick Up/Activation Method|Description|
+|---|---|
+|Voice Activity|Activates mic automatically when user speaks.|
+|Push to Talk (PPT)|Activates mic on press of a key or shortcut, similar to a walkie-talkie.|
+### Enable Voice Activity
+
+1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
+2. Click **Voice & Video** under App Settings ([Figure 3](#figure-3-voice--video-settings)).
+3. Select **Voice Activity** under Input Mode.
+###### Figure 7. Voice Activity
+![voice activity](https://github.com/srinjon/myfile/blob/main/voice%20activity.png)
+
+4. Ensure your mic is turned on.
+5. Speak into your mic to test input sensitivity (mic sensitivity).
+###### Figure 8. Mic testing input sensitivity.
+![mic testing](https://github.com/srinjon/myfile/blob/main/mic%20test.gif)
