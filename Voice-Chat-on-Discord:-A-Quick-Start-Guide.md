@@ -1,5 +1,4 @@
 # Table of Contents
-1.2 [Home](Hello)
 1. [What is Discord?](#what-is-discord)
 2. [What is Discord Voice Chat?](#what-is-discord-voice-chat)
 3. [How to Set Up Your Mic and Speakers](#how-to-set-up-your-mic-and-speakers)
