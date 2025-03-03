@@ -7,3 +7,10 @@ Discord is a popular topic-based chat platform where you can share, collaborate,
 Voice chat allows users to talk and hear each others' voices. Instead of communicating via typing, voice chat helps free your hands while you game, work, or just hang out with friends online. Voice chat is available in voice channels and in voice calls.
 
 After reading this document you will know how to: set up your mic and speakers, test your mic to ensure it's working at the right volume, enable whether your mic activates automatically while you speak or through a press of a button, and most importantly, join a voice channel to speak with your friends.
+## How to Set Up Your Mic and Speakers
+1. Navigate your **User Settings**.
+###### Figure 2. User Settings
+![Figure 2. User Settings](https://github.com/user-attachments/assets/ab19d980-e589-46a9-9f7a-5de6fab4921c)
+<br>
+2. Click **Voice & Video** under App Settings
+###### Figure 3. Voice & Video Settings
