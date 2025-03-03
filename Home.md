@@ -21,3 +21,13 @@ After reading this document you will know how to: set up your mic and speakers, 
 4. Select your Output Device (Speakers) from the Output Device dropdown menu ([Figure 4](#figure-4-inputoutput-device-settings)).
 ###### Figure 4. Input/Output Device Settings
 ![Input/Output](https://github.com/srinjon/myfile/blob/main/adjust%20input%20output%20as%20necessary.png)
+## Test Your Mic
+While not required to join voice chat, if you intend to talk in voice mic testing is recommended.
+<br>
+1. Navigate to **User Settings** ([Figure 2](#figure-2-user-settings)).
+2. Click **Voice & Video** under App Settings ([Figure 3](#figure-3-voice--video-settings)).
+3. Click **Let's Check** and start speaking. Press **Stop Testing** to end your mic test.
+###### Figure 5. Mic Test in Progress.
+![Mic test](https://github.com/srinjon/myfile/blob/main/mic%20test.gif)
+<br><br>
+After you speak, your voice will be played back to you through your selected output device.
